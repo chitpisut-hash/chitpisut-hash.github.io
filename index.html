@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>จัดตารางเวรพยาบาล · Nurse Roster</title>
+<meta name="description" content="โปรแกรมจัดตารางเวรพยาบาล ตรวจกฎ แลกเวร พิมพ์ตารางเวร และหลักฐานเบิกค่าตอบแทน ข้อมูลเก็บใน Google Drive ของผู้ใช้เอง">
+<style>
+  body { margin: 0; font-family: "Sukhumvit Set", "Sarabun", system-ui, sans-serif; color: #1e293b; line-height: 1.7; background: #f8fafc; }
+  header { background: linear-gradient(160deg, #1f8f82, #0f766e 45%, #064e45); color: #fff; padding: 56px 20px 48px; text-align: center; }
+  header h1 { margin: 0 0 6px; font-size: 2.1rem; }
+  header p { margin: 0 auto; max-width: 640px; color: #ccfbf1; }
+  .cta { display: inline-block; margin-top: 22px; background: #fbbf24; color: #134e4a; font-weight: 700; padding: 12px 26px; border-radius: 999px; text-decoration: none; }
+  main { max-width: 880px; margin: 0 auto; padding: 28px 20px 48px; }
+  h2 { color: #0f766e; margin-top: 34px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .card { background: #fff; border: 1px solid #ccfbf1; border-radius: 12px; padding: 14px 16px; }
+  .card b { color: #0f766e; }
+  .en { color: #475569; font-size: .95rem; border-left: 3px solid #99f6e4; padding-left: 12px; }
+  footer { text-align: center; color: #64748b; font-size: .9rem; padding: 24px 16px 40px; border-top: 1px solid #e2e8f0; }
+  a { color: #0f766e; }
+</style>
+</head>
+<body>
+<header>
+  <h1>จัดตารางเวรพยาบาล</h1>
+  <p>จัดเวรทั้งเดือน ตรวจกฎ แลกเวร พิมพ์ตารางเวร และหลักฐานเบิกค่าตอบแทน ในที่เดียว · ใช้ผ่านเว็บเบราว์เซอร์ ไม่ต้องติดตั้ง</p>
+  <a class="cta" href="https://script.google.com/macros/s/AKfycbz6T2ICZC83k3PmJ3kbUNRMehIZgFaiNl6vw0K42Y6SVk3azxBDpKnzKQIWRb7107rO/exec">เข้าใช้งานด้วยบัญชี Google</a>
+</header>
+<main>
+  <h2>โปรแกรมนี้ทำอะไร</h2>
+  <div class="grid">
+    <div class="card"><b>จัดเวรอัตโนมัติ</b><br>ได้ตารางทั้งเดือนตามจำนวนคนต่อเวร คำขอเวร โควตา และกฎของหน่วยงาน</div>
+    <div class="card"><b>ตรวจกฎทุกช่อง</b><br>ดึกต่อเช้า บ่ายต่อดึก เวรซ้อน ลาแต่มีเวร ระบายสีให้เห็นทันที</div>
+    <div class="card"><b>แลกเวรมีประวัติ</b><br>ตรวจกฎก่อนบันทึก และเก็บประวัติการแลกทุกครั้ง</div>
+    <div class="card"><b>เอกสารตามแบบฟอร์มราชการ</b><br>ตารางการขึ้นปฏิบัติงาน หลักฐานเบิก สรุปเบิกจ่าย บัญชีลงชื่อ</div>
+  </div>
+
+  <h2>ข้อมูลของคุณอยู่ที่ไหน</h2>
+  <p>ผู้ใช้เข้าสู่ระบบด้วยบัญชี Google ของตัวเอง แต่ละหน่วยงานคือไฟล์ Google Sheets หนึ่งไฟล์ <b>ใน Google Drive ของผู้สร้าง</b>
+    ผู้พัฒนาไม่มีสำเนาข้อมูลและเปิดดูข้อมูลของผู้ใช้ไม่ได้ ผู้ใช้เห็นเฉพาะหน่วยงานที่ตัวเองสร้างหรือได้รับเชิญ
+    อ่านรายละเอียดใน <a href="privacy.html">นโยบายความเป็นส่วนตัว</a></p>
+
+  <h2>About (English)</h2>
+  <div class="en">
+    <p><b>Nurse Roster</b> is a free web app for hospital wards in Thailand to build monthly nurse duty rosters, check
+      scheduling rules, record shift swaps, and print government-format rosters and overtime payment forms.</p>
+    <p>Users sign in with their own Google Account. Each ward is a Google Sheets file created in the user's own Google Drive;
+      the app reads and writes only those files. The developer does not receive, store, or have access to any user data.
+      See the <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+</main>
+<footer>
+  พัฒนาโดย นางสาวจิตต์พิสุทธิ์ พิมพ์ถาวร · โรงพยาบาลวัฒนานคร<br>
+  ติดต่อ: <a href="mailto:chitpisut@gmail.com">chitpisut@gmail.com</a> · <a href="privacy.html">นโยบายความเป็นส่วนตัว / Privacy Policy</a>
+</footer>
+</body>
+</html>
